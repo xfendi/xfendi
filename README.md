@@ -4,7 +4,7 @@ Full-stack dev from Poland. I build SaaS apps, Discord bots, and web tools, most
 
 ### Projects
 
-- **[Kloff](https://kloff.app)** – simple, modern email hosting for your own domain. Connect a domain, add two DNS records, and get webmail with shared mailboxes and aliases.
+- **[Kloff](https://kloff.app)** – simple email hosting for your own domain, with webmail, shared mailboxes, and aliases.
 - **[frozi.lol](https://frozi.lol)** – bio link pages with custom themes, animated backgrounds, live Discord presence, music, and analytics.
 - **[47spotted](https://47spotted.pl)** – spot a 47 in the real world, snap a photo, and climb the overall and weekly rankings.
 - **[lurk.pics](https://lurk.pics)** – image hosting for Discord and ShareX, with instant uploads, one-click ShareX config, and custom embeds.
