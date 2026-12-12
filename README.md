@@ -1,6 +1,6 @@
 ## Hey, I'm FROZIAK
 
-Full-stack dev from Poland. I build SaaS apps, Discord bots, and web tools, mostly with JavaScript. Next.js is my go-to.
+Full-stack dev from Poland. I build SaaS apps, Discord bots, and web tools, mostly with Next.js.
 
 ### What I'm working on
 
@@ -13,11 +13,7 @@ Full-stack dev from Poland. I build SaaS apps, Discord bots, and web tools, most
 
 ### Stack
 
-- **Frontend:** Next.js, React.js, Vue.js, HTML, CSS
-- **Mobile:** React Native, Expo
-- **Backend:** Node.js, Express
-- **Databases:** MongoDB, Firebase, Supabase, Convex
-- **Payments:** Stripe
+Next.js, React, Vue, React Native, Expo, Node.js, Express, MongoDB, Firebase, Supabase, Convex, Stripe
 
 Find me on **[frozi.lol/fendziorr](https://frozi.lol/fendziorr)** or DM me on **[Discord](https://discord.com/users/804372572928999434)**!
 
